@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevFest Certificate Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>DevFest Motihari Certificate Generator</h1>
+        <div class="color-band"></div>
+    </header>
+
+    <div class="container">
+        <form id="certificate-form">
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" placeholder="Enter your full name" required>
+                <small id="nameError" class="error-message"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email address" required>
+                <small id="emailError" class="error-message"></small>
+            </div>
+
+            <button type="submit" id="generate-btn">Generate & Download Certificate</button>
+        </form>
+    </div>
+
+    <canvas id="certificate-canvas" width="1200" height="800" style="display: none;"></canvas>
+
+    <footer>
+        <p>&copy; 2025 DevFest Community Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
